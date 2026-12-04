@@ -2,6 +2,8 @@
 main:
   - title: "About"
     url: /about/
+  - title: "Apps"
+    url: /apps/
   - title: "Posts Archive"
     url: /year-archive/
   - title: "Tags Archive"
